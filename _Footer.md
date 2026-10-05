@@ -1,0 +1,1 @@
+Public navigation only. Canonical code, protocol, checkpoint identity and receipts remain in the versioned repository.
